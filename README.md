@@ -16,6 +16,7 @@ welcome to my repository for the programming through problem solving (pps) cours
 
 
 #Repository structure
+
 . assignment1_a.c - Syntax Error Debugging
 
 . assignment1_b.c - Logical Error Debugging
