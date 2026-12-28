@@ -4,7 +4,6 @@ PPS Self-Learning Assignment
 welcome to my repository for the programming through problem solving (pps) coursework
 
 #Student Details
-
 . Student name : Sanjeeta Patil
 
 . Roll number : 29
@@ -15,8 +14,8 @@ welcome to my repository for the programming through problem solving (pps) cours
 
 . Academic Year : 2026-2027
 
-#Repository structure
 
+#Repository structure
 . assignment1_a.c - Syntax Error Debugging
 
 . assignment1_b.c - Logical Error Debugging
